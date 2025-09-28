@@ -1,0 +1,24 @@
+.form {
+	display: flex;
+	width: 100%;
+	flex-direction: row;
+	gap: 5px;
+	border: 2px solid var(--bg-color-secondary);
+	padding: 5px;
+}
+
+.form input {
+	width: 100%;
+	padding: 10px;
+	outline: none;
+	border: none;
+}
+
+.form button {
+	width: 50px;
+	font-size: 32px;
+	outline: none;
+	border: none;
+	background-color: var(--bg-color-secondary);
+	cursor: pointer;
+}
